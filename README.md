@@ -55,7 +55,7 @@ Détails : [OSINT/site.md](OSINT/site.md)
 |---|---|---|
 | h8mail | [Dépôt GitHub](https://github.com/khast3x/h8mail) | Recherche OSINT liée aux adresses e-mail et aux fuites connues, en local. |
 | Toutatis | [Dépôt GitHub](https://github.com/megadose/toutatis) | Recherche d’informations publiques associées à un identifiant Instagram. |
-| UserSearch | [Ouvrir](https://usersearch.org/) | Recherche d’un nom d’utilisateur sur différents services en ligne. |
+| UserSearch | [Ouvrir](https://usersearch.com/) | Recherche d’un nom d’utilisateur sur différents services en ligne. |
 | Sherlock | [Dépôt GitHub](https://github.com/sherlock-project/sherlock) | Recherche d’un pseudonyme sur de nombreuses plateformes. |
 | Web-Check | [Ouvrir](https://web-check.xyz/) | Vérifications et reconnaissance de domaines, services, DNS et éléments exposés. |
 | OSINT Framework | [Ouvrir](https://osintframework.com/) | Répertoire organisé de ressources et méthodes OSINT. |
