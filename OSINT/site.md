@@ -6,7 +6,7 @@ L’OSINT consiste à recueillir et vérifier des informations accessibles publi
 
 | Outil | Lien | Utilité |
 |---|---|---|
-| UserSearch | [Ouvrir](https://usersearch.org/) | Vérifier la présence d’un pseudonyme sur plusieurs services. |
+| UserSearch | [Ouvrir](https://usersearch.com/) | Vérifier la présence d’un pseudonyme sur plusieurs services. |
 | Web-Check | [Ouvrir](https://web-check.xyz/) | Examiner les informations publiques d’un domaine ou d’une URL de test. |
 | OSINT Framework | [Ouvrir](https://osintframework.com/) | Annuaire de méthodes et d’outils OSINT classés par thème. |
 | Exploit-DB | [Ouvrir](https://www.exploit-db.com/) | Rechercher des vulnérabilités publiques afin de comprendre et corriger un risque. |
