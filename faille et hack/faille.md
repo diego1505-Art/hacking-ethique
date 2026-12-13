@@ -1,6 +1,13 @@
 # Failles web — comprendre et corriger
 
-Cette note présente plusieurs familles de failles web de manière pédagogique. Les exemples doivent être reproduits uniquement sur une application locale volontairement vulnérable, comme DVWA, WebGoat ou une application créée pour le test.
+Cette note présente plusieurs familles de failles web de manière pédagogique. Les exemples doivent être reproduits uniquement sur une application locale volontairement vulnérable ou une cible autorisée.
+
+## Laboratoires d’entraînement
+
+- [DVWA — Damn Vulnerable Web Application](https://github.com/digininja/DVWA) est une application PHP/MariaDB conçue pour pratiquer des vulnérabilités web à plusieurs niveaux. Le projet déconseille explicitement de l’installer sur un serveur accessible depuis Internet. Utilisez une machine virtuelle ou une instance liée à `127.0.0.1`.
+- [OWASP WebGoat](https://owasp.org/www-project-webgoat/) est un environnement interactif d’apprentissage consacré aux vulnérabilités des applications web, notamment Java. OWASP recommande de l’utiliser dans un environnement sûr et de limiter son exposition au réseau.
+
+Ces applications sont volontairement vulnérables. Ne les exposez pas à Internet et ne reproduisez pas leurs exercices sur des services tiers.
 
 ## 1. XXE — XML External Entity
 

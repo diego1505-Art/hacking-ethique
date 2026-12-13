@@ -1,20 +1,22 @@
 # OSINT
 
-L’OSINT, ou renseignement en sources ouvertes, consiste à rechercher, recouper et vérifier des informations accessibles publiquement. Une information publique n’est pas automatiquement libre de tout usage : la vie privée, les conditions des services et la législation restent applicables.
+L’OSINT, ou renseignement en sources ouvertes, consiste à rechercher, recouper et vérifier des informations accessibles publiquement. Le respect de la loi, de la vie privée et des conditions d’utilisation des services s’applique à chaque recherche.
 
-## Ce que couvre cette catégorie
+## Catégories du catalogue
 
-Le fichier [site.md](site.md) rassemble des outils web et locaux pour :
+Le fichier [site.md](site.md) classe les ressources par usage :
 
-- rechercher un pseudonyme sur plusieurs plateformes ;
-- vérifier des informations publiques liées à un domaine ou une adresse IP ;
-- organiser une recherche avec OSINT Framework ;
-- étudier des vulnérabilités publiées dans un objectif défensif.
+- fondamentaux et cadre légal ;
+- recherche web, comptes et identifiants ;
+- domaines, infrastructures et veille technique ;
+- géolocalisation et données cartographiques ;
+- recherche d’images et analyse visuelle ;
+- prise de notes, documentation et communautés.
 
-La note détaille aussi l’installation de h8mail, Toutatis, Sherlock, DaProfiler, GitFive et IPinfo CLI.
+Il détaille aussi l’installation des outils locaux déjà présents : h8mail, Toutatis, Sherlock, DaProfiler, GitFive et IPinfo CLI.
 
 ## Méthode recommandée
 
-Commencez par une question précise et un périmètre autorisé. Notez la source, la date et le niveau de confiance. Recoupez les informations avec plusieurs sources indépendantes et ne publiez que les données nécessaires.
+Définissez une question précise et un périmètre autorisé. Notez les sources et les dates, puis recoupez les résultats. Les résultats associés à un nom, un pseudonyme ou une image sont des pistes et ne prouvent pas à eux seuls l’identité d’une personne.
 
-Les outils locaux doivent être utilisés sur vos propres comptes, vos domaines de test ou des données pour lesquelles vous avez une autorisation explicite. Consultez la liste complète et les commandes : [site.md](site.md).
+Les outils Jimpl et AperiSolve sont déjà répertoriés dans [Forensics](../Forensics/site.md) et ne sont pas dupliqués ici. Consultez le [catalogue complet](site.md) avant d’ajouter une ressource.

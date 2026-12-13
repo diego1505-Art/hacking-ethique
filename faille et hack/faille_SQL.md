@@ -8,7 +8,8 @@ L’injection SQL survient lorsqu’une application assemble une requête SQL av
 
 - VirtualBox ou une autre solution de virtualisation ;
 - une machine Kali ou Debian de laboratoire ;
-- DVWA ou WebGoat installé localement ;
+- [DVWA](https://github.com/digininja/DVWA), application PHP/MariaDB volontairement vulnérable, adaptée aux exercices web de différents niveaux. Son projet déconseille explicitement de l’exposer sur un serveur accessible depuis Internet ; liez-la à `127.0.0.1` ou à un réseau privé de laboratoire ;
+- [OWASP WebGoat](https://owasp.org/www-project-webgoat/), plateforme interactive qui enseigne les vulnérabilités web courantes, notamment dans les applications Java. OWASP recommande de la faire fonctionner dans un environnement sûr et isolé ;
 - SQLmap et Burp Suite Community pour observer les requêtes ;
 - un instantané de la machine avant les exercices.
 
@@ -20,7 +21,7 @@ sudo apt install sqlmap burpsuite
 sqlmap --version
 ```
 
-Pour DVWA, utilisez sa documentation officielle et configurez-le sur `127.0.0.1` ou dans un réseau privé hôte. Ne rendez pas l’application accessible depuis Internet.
+Pour DVWA, suivez sa [documentation officielle](https://github.com/digininja/DVWA) et configurez-le sur `127.0.0.1` ou dans un réseau privé hôte. Pour WebGoat, suivez les [instructions OWASP](https://owasp.org/www-project-webgoat/) et conservez le service dans un environnement isolé. Ne rendez ni l’une ni l’autre de ces applications accessibles depuis Internet.
 
 ## Comprendre le problème
 
