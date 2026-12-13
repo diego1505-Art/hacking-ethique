@@ -1,6 +1,11 @@
 name: Publier CYBER INDEX sur GitHub Pages
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'speed site/**'
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:

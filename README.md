@@ -30,7 +30,7 @@ Les procédures d’exercice sont dans [la note sécurité web](faille%20et%20ha
 
 ## Site CYBER INDEX
 
-La version statique existante est rangée dans [`speed site/`](speed%20site/). Après l’activation de Pages dans les paramètres du dépôt avec la source **GitHub Actions**, lancez manuellement le workflow [Publier CYBER INDEX sur GitHub Pages](.github/workflows/pages.yml) depuis l’onglet **Actions**.
+La version statique existante est rangée dans [`speed site/`](speed%20site/). Le workflow [GitHub Pages](.github/workflows/pages.yml) republie automatiquement le site après un push sur `main` lorsque ce dossier change. Il peut aussi être lancé manuellement depuis l’onglet **Actions**.
 
 ## Index des notes
 
